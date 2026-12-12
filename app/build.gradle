@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' version '8.2.2' }
+android {
+  namespace 'com.astrostrike.retro'
+  compileSdk 34
+  defaultConfig { applicationId 'com.astrostrike.retro'; minSdk 23; targetSdk 34; versionCode 2; versionName '2.0' }
+  signingConfigs { debug { storeFile file('astro.jks'); storePassword 'android'; keyAlias 'a'; keyPassword 'android' } }
+}
